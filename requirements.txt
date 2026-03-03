@@ -1,0 +1,6 @@
+streamlit
+matplotlib
+PyPDF2
+scikit-learn
+fuzzywuzzy
+python-Levenshtein
